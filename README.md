@@ -53,9 +53,10 @@ A dynamic web application that helps users discover meal inspiration with detail
 ## 📦 Installation
 
 1. Clone the repository:
+
 ```bash
 git clone <repository-url>
-cd Abdulhady-Ibrahim-Mon-Thurs-10AM-1PM-Assignment8-01203700038
+cd Abdulhady-Ibrahim-Mon-Thurs-10AM-1PM-Assignment8
 ```
 
 2. No dependencies to install - just open the project!
@@ -82,6 +83,7 @@ Simply open `index.html` in your web browser to launch the application.
 ### Recipe Information Included
 
 Each recipe contains:
+
 - **Title**: Recipe name
 - **Image**: Visual representation
 - **Rating**: User rating out of 5
@@ -99,6 +101,7 @@ Each recipe contains:
 ### Recipe Examples
 
 The app includes recipes from various cuisines:
+
 - Classic Olivier Salad (Russian Potato Salad)
 - Spicy Seafood Stew with Sourdough
 - And many more...
@@ -106,35 +109,24 @@ The app includes recipes from various cuisines:
 ## 💡 How It Works
 
 The application uses:
+
 - **Static data** stored in JavaScript arrays
 - **Dynamic rendering** to display recipes on the page
 - **Bootstrap components** for responsive layout
 - **Font Awesome icons** for user interface elements
 
-## 🎓 Assignment Details
-
-- **Course**: Full-Stack Web Development - Front-end
-- **Assignment**: #8
-- **Schedule**: Monday-Thursday, 10 AM - 1 PM
-- **Student ID**: 01203700038
-
 ## 👨‍💻 Author
 
 **Abdulhady Ibrahim**  
-Student ID: 01203700038  
 Full-Stack Web Development Course
 
 ## 📝 License
 
 This project is for educational purposes as part of the Full-Stack Web Development course.
 
-## 🤝 Contributing
-
-This is an educational project. Contributions are not accepted at this time.
-
 ---
 
-**Created**: December 2024  
+**Created**: December 2025  
 **Last Updated**: December 2025
 
 For questions or feedback, please contact the course instructor.
