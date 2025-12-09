@@ -1,0 +1,147 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --main-color: rgb(255, 78, 25);
+  --bg-cream: #fff9f0;
+}
+
+.navbar-brand__icon {
+  background-color: rgb(255, 78, 25);
+  color: #fff;
+  border-color: rgb(255, 78, 25) !important;
+}
+
+.text-main {
+  color: var(--main-color) !important;
+}
+
+.bg-main {
+  background-color: var(--main-color) !important;
+  border-color: var(--main-color) !important;
+}
+
+.bg-light-cream {
+  background-color: var(--bg-cream);
+}
+
+.small-txt {
+  font-size: 11px;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+.btn-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-number {
+  width: 28px;
+  height: 28px;
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.nav-link-custom {
+  background: none;
+  border: none;
+  font-weight: 600;
+  position: relative;
+}
+
+.nav-link-custom.active {
+  color: var(--main-color);
+}
+
+.nav-link-custom.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--main-color);
+}
+
+.hover-effect:hover {
+  opacity: 0.9;
+}
+
+.instruction-num {
+  width: 45px;
+  height: 45px;
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  flex-shrink: 0;
+  border-radius: 12px;
+  border-radius: 50%;
+}
+
+.nutri-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 1.1rem;
+}
+
+.tip-card {
+  background-color: var(--bg-cream);
+  border-left: 5px solid #ffc107;
+}
+
+.tip-card {
+  border-left-color: #ffc107;
+}
+
+.tip-icon {
+  width: 24px;
+  height: 24px;
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--main-color);
+}
